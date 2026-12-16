@@ -13,6 +13,71 @@
         .header { text-align: center; border-bottom: 3px solid #24306e; padding-bottom: 20px; margin-bottom: 30px; }
         .company-name { font-size: 2rem; color: #24306e; font-weight: 700; margin-bottom: 5px; }
         .company-subtitle { font-size: 1rem; color: #666; }
+        .contract-title { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: #333; margin: 30px 0 20px; text-align: center; }
+        .section { margin-bottom: 30px; }
+        .section-title { font-size: 1.3rem; color: #24306e; margin-bottom: 15px; font-weight: 700; border-left: 4px solid #a9c4e8; padding-left: 15px; }
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+        .info-item { padding: 10px; background: #f9f9f9; border-radius: 5px; }
+        .info-label { font-weight: 700; color: #666; font-size: 0.9rem; margin-bottom: 5px; }
+        .info-value { color: #333; font-size: 1.1rem; }
+        .package-details { background: #f2f5fc; padding: 20px; border-radius: 8px; border: 2px solid #a9c4e8; }
+        .package-title { font-size: 1.5rem; color: #24306e; margin-bottom: 15px; text-align: center; font-weight: 700; }
+        .package-list { list-style: none; padding: 0; }
+        .package-list li { padding: 8px 0; padding-left: 30px; position: relative; color: #333; }
+        .package-list li:before { content: "✅"; position: absolute; left: 0; }
+        .package-extras { background: #e3f2fd; padding: 15px; border-radius: 8px; margin-top: 15px; border-left: 4px solid #2196f3; }
+        .package-extras-title { font-weight: 700; color: #1976d2; margin-bottom: 10px; }
+        .package-optional { background: #f0fdf4; padding: 15px; border-radius: 8px; margin-top: 15px; border-left: 4px solid #22c55e; }
+        .package-optional-title { font-weight: 700; color: #16a34a; margin-bottom: 10px; }
+        .package-pending { background: #fff3e0; padding: 15px; border-radius: 8px; margin-top: 15px; border-left: 4px solid #ff9800; }
+        .package-pending-title { font-weight: 700; color: #e65100; margin-bottom: 10px; }
+        .package-pending ul { padding-left: 20px; color: #7a4a12; }
+        .package-pending li { margin-bottom: 6px; }
+        .pricing-table { width: 100%; margin-top: 20px; border-collapse: collapse; }
+        .pricing-table th, .pricing-table td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        .pricing-table th { background: #24306e; color: white; font-weight: 700; }
+        .total-row { background: #f9f9f9; font-weight: 700; font-size: 1.2rem; }
+        .paid-row { background: #e8f5e9; }
+        .pending-row { background: #fff3e0; }
+        .free-row { background: #f0fdf4; }
+        .signatures { margin-top: 50px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .signature-box { text-align: center; }
+        .signature-line { border-top: 2px solid #333; margin-top: 60px; padding-top: 10px; }
+        .terms { background: #f9f9f9; padding: 20px; border-radius: 8px; margin-top: 30px; font-size: 0.9rem; color: #666; }
+        .terms-title { font-weight: 700; color: #333; margin-bottom: 10px; }
+        .terms ul { padding-left: 20px; }
+        .terms li { margin-bottom: 8px; }
+        .table-right { text-align: right; }
+        .contract-date { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; color: #666; font-size: 0.9rem; }
+        .nav-links { display: flex; justify-content: center; gap: 15px; margin: 20px 0; flex-wrap: wrap; }
+        .nav-links a { display: inline-block; background: #24306e; color: white; padding: 10px 25px; border-radius: 25px; text-decoration: none; transition: all 0.3s; }
+        .nav-links a:hover { background: #141c46; transform: translateY(-2px); }
+        .nav-links a.active { background: #d4b26a; color: #141a3d; font-weight: 700; }
+        .print-btn { position: fixed; top: 16px; right: 16px; background: #24306e; color: #fff; border: 0; padding: 10px 18px; border-radius: 22px; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,.2); z-index: 50; }
+        @media (max-width: 768px) { .print-btn { top: auto; right: auto; bottom: 14px; left: 14px; } }
+        @media print { .print-btn, .nav-links { display: none !important; } body { background: #fff; padding: 0; } .container { box-shadow: none; } }
+        .pending-value { color: #b26a00; font-style: italic; }
+        @media (max-width: 600px) { .info-grid { grid-template-columns: 1fr; } .signatures { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">🖨️ Imprimir / PDF</button>
+    <div class="container">
+        <div class="header">
+            <div class="company-name">Producciones Foro 7</div>
+            <div class="company-subtitle">Fotografía · Video · Dron · Invitaciones Web</div>
+            <div class="company-subtitle">Padilla 112, Cumbres de Arbide, León, Gto. · Tel: 477-920-3776</div>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">💌 Invitación</a>
+            <a href="selector.html">📸 Fotos</a>
+            <a href="invitados.html">👥 Invitados</a>
+            <a href="contrato.html" class="active">📄 Contrato</a>
+            <a href="logistica.html">📋 Logística</a>
+            <a href="datos.html">✍️ Datos</a>
+        </div>
+
         <h2 class="contract-title">CONTRATO DE SERVICIOS FOTOGRÁFICOS<br>BODAS DE PLATA</h2>
 
         <div class="section">
