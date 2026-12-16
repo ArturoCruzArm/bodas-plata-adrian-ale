@@ -25,7 +25,7 @@ const CONFIG = {
     nombre:             (window.EVENT_CONFIG && window.EVENT_CONFIG.nombre)             || 'Adrián & Ale',
     telefono:           (window.EVENT_CONFIG && window.EVENT_CONFIG.telefono)           || '',
     fechaEvento:        (window.EVENT_CONFIG && window.EVENT_CONFIG.fechaEvento)        || new Date(2026, 11, 18, 17, 0, 0),
-    limiteImpresion:    200,
+    limiteImpresion:    100,
     limiteInvitacion:   1,
     costoFotoAdicional: (window.EVENT_CONFIG && window.EVENT_CONFIG.costoFotoAdicional) || 15,
 };
