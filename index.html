@@ -98,7 +98,7 @@
     <nav class="nav-dots" id="navDots" aria-label="Navegación de secciones">
         <button class="nav-dot active" data-section="initial" data-label="Inicio" aria-label="Ir a inicio"></button>
         <button class="nav-dot" data-section="quote" data-label="Mensaje" aria-label="Ir a mensaje"></button>
-        <button class="nav-dot" data-section="gallery" data-label="Nosotros" aria-label="Ir a fotos" hidden></button>
+        <button class="nav-dot" data-section="gallery" data-label="Nosotros" aria-label="Ir a fotos"></button>
         <button class="nav-dot" data-section="countdown" data-label="Cuenta Regresiva" aria-label="Ir a cuenta regresiva"></button>
         <button class="nav-dot" data-section="ceremony" data-label="Ceremonia" aria-label="Ir a ceremonia"></button>
         <button class="nav-dot" data-section="reception" data-label="Recepción" aria-label="Ir a recepción"></button>
@@ -155,12 +155,14 @@
         </section>
 
         <!-- 5. Galería de la sesión -->
-        <section class="content-section" data-section="gallery" hidden>
+        <section class="content-section" data-section="gallery">
             <div class="hero-content">
                 <p class="hero-subtitle">25 AÑOS DE HISTORIA</p>
                 <h1 class="hero-title">NOSOTROS</h1>
-                <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-grid" id="galleryGrid" style="grid-template-columns:minmax(0,320px);justify-content:center;">
+                    <button type="button" data-full="img/primera-boda.webp"><img src="img/thumb/primera-boda.webp" alt="Adrián y Ale el día de su boda, hace 25 años" loading="lazy"></button>
                 </div>
+                <p class="quote-message" style="margin-top:14px;font-size:1rem;">El día de nuestra boda, hace 25 años</p>
                 <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
             </div>
         </section>

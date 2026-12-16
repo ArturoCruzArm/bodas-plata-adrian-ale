@@ -7,7 +7,9 @@
 // Bodas de plata Adrián & Ale · 18 de diciembre de 2026.
 // El índice histórico identifica la misma foto en localStorage y Supabase.
 // Se conserva aunque se retire una toma o se sustituya por su versión editada.
-const photoCatalog = []; // se llena cuando lleguen las fotos (scripts: generador-photos-list)
+const photoCatalog = [
+  { "index": 1, "file": "img/primera-boda.webp" } // foto de su boda, elegida para la ampliación
+];
 const photos = [];
 photoCatalog.forEach(({index, file}) => { photos[index] = file; });
 const visiblePhotoIndexes = photoCatalog.map(photo => photo.index);
