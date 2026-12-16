@@ -127,7 +127,7 @@ function initMusic() {
 // CUENTA REGRESIVA - CORREGIDA
 // ===================================
 function initCountdown() {
-    // Fecha: viernes 18 de diciembre de 2026 (hora por confirmar)
+    // Fecha: viernes 18 de diciembre de 2026 5:00 PM
     const weddingYear = 2026;
     const weddingMonth = 11; // Diciembre (0=enero)
     const weddingDay = 18;

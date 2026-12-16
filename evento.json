@@ -1,6 +1,6 @@
 {
   "_version_estandar": 1,
-  "identidad": { "slug": "bodas-plata-adrian-ale", "tipo": "bodas_plata", "fecha_evento": "2026-12-18", "hora_inicio": null, "hora_fin": null, "dominio": "bodas-plata-adrian-ale.invitados.org", "carpeta": "D:/eventos/2026/12/18/bodas-plata-adrian-ale" },
+  "identidad": { "slug": "bodas-plata-adrian-ale", "tipo": "bodas_plata", "fecha_evento": "2026-12-18", "hora_inicio": "17:00", "hora_fin": null, "dominio": "bodas-plata-adrian-ale.invitados.org", "carpeta": "D:/eventos/2026/12/18/bodas-plata-adrian-ale" },
   "cliente": { "nombres_festejados": "Adrián Ortiz Delgado y Ale", "contacto_nombre": "Adrián Ortiz Delgado", "whatsapp": "ver contrato (no se duplica aquí)", "ciudad_cliente": "León", "cliente_recurrente": null },
   "origen": { "canal": null, "gclid": null, "campana_o_anuncio": null, "fecha_primer_contacto": null, "fecha_contrato": "2026-02-21", "dias_contacto_a_contrato": null },
   "venta": {
@@ -20,5 +20,5 @@
     "lugares_en_mesa_equipo": null
   },
   "produccion": { "entregables": ["100 fotos impresas 5x7", "caja impresa para fotos", "película USB editada y musicalizada", "caja impresa para USB", "videoclip para proyección", "ampliación 50x60 con marco"] },
-  "pendientes": [ "Hora de inicio de la misa (corregida a mano en el contrato)", "Dirección de La Finca", "Minuto a minuto y hora de término", "Pasar las fotos del recuerdo de WhatsApp al proyecto" ]
+  "pendientes": [ "Dirección de La Finca", "Minuto a minuto y hora de término", "Pasar las fotos del recuerdo de WhatsApp al proyecto" ]
 }
